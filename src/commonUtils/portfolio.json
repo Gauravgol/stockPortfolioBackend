@@ -1,0 +1,214 @@
+[
+  {
+    "sector": "Financial Sector",
+    "stocks": [
+      {
+        "name": "HDFC Bank",
+        "symbol": "HDFCBANK",
+        "exchange": "NSE",
+        "purchasePrice": 1500,
+        "qty": 50
+      },
+      {
+        "name": "Bajaj Finance",
+        "symbol": "BAJFINANCE",
+        "exchange": "NSE",
+        "purchasePrice": 6500,
+        "qty": 15
+      },
+      {
+        "name": "ICICI Bank",
+        "symbol": "ICICIBANK",
+        "exchange": "NSE",
+        "purchasePrice": 800,
+        "qty": 80
+      },
+      {
+        "name": "Bajaj Housing",
+        "symbol": "BAJAJHSG",
+        "exchange": "NSE",
+        "purchasePrice": 130,
+        "qty": 500
+      },
+      {
+        "name": "Savani Financials",
+        "symbol": "SAVANI",
+        "exchange": "BSE",
+        "purchasePrice": 25,
+        "qty": 1000
+      }
+    ]
+  },
+  {
+    "sector": "Tech Sector",
+    "stocks": [
+      {
+        "name": "Affle India",
+        "symbol": "AFFLE",
+        "exchange": "NSE",
+        "purchasePrice": 1200,
+        "qty": 40
+      },
+      {
+        "name": "LTI Mindtree",
+        "symbol": "LTIM",
+        "exchange": "NSE",
+        "purchasePrice": 4800,
+        "qty": 10
+      },
+      {
+        "name": "KPIT Tech",
+        "symbol": "KPITTECH",
+        "exchange": "NSE",
+        "purchasePrice": 700,
+        "qty": 60
+      },
+      {
+        "name": "Tata Tech",
+        "symbol": "TATATECH",
+        "exchange": "NSE",
+        "purchasePrice": 1100,
+        "qty": 50
+      },
+      {
+        "name": "BLS E-Services",
+        "symbol": "BLSE",
+        "exchange": "NSE",
+        "purchasePrice": 230,
+        "qty": 150
+      },
+      {
+        "name": "Tanla",
+        "symbol": "TANLA",
+        "exchange": "NSE",
+        "purchasePrice": 1100,
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "sector": "Consumer",
+    "stocks": [
+      {
+        "name": "Dmart",
+        "symbol": "DMART",
+        "exchange": "NSE",
+        "purchasePrice": 3800,
+        "qty": 25
+      },
+      {
+        "name": "Tata Consumer",
+        "symbol": "TATACONSUM",
+        "exchange": "NSE",
+        "purchasePrice": 850,
+        "qty": 90
+      },
+      {
+        "name": "Pidilite",
+        "symbol": "PIDILITIND",
+        "exchange": "NSE",
+        "purchasePrice": 2400,
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "sector": "Power",
+    "stocks": [
+      {
+        "name": "Tata Power",
+        "symbol": "TATAPOWER",
+        "exchange": "NSE",
+        "purchasePrice": 220,
+        "qty": 200
+      },
+      {
+        "name": "KPI Green",
+        "symbol": "KPIGREEN",
+        "exchange": "NSE",
+        "purchasePrice": 900,
+        "qty": 40
+      },
+      {
+        "name": "Suzlon",
+        "symbol": "SUZLON",
+        "exchange": "NSE",
+        "purchasePrice": 45,
+        "qty": 400
+      },
+      {
+        "name": "Gensol",
+        "symbol": "GENSOL",
+        "exchange": "NSE",
+        "purchasePrice": 1000,
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "sector": "Pipe Sector",
+    "stocks": [
+      {
+        "name": "Hariom Pipes",
+        "symbol": "HARIOMPIPE",
+        "exchange": "NSE",
+        "purchasePrice": 600,
+        "qty": 50
+      },
+      {
+        "name": "Astral",
+        "symbol": "ASTRAL",
+        "exchange": "NSE",
+        "purchasePrice": 1500,
+        "qty": 40
+      },
+      {
+        "name": "Polycab",
+        "symbol": "POLYCAB",
+        "exchange": "NSE",
+        "purchasePrice": 2800,
+        "qty": 25
+      }
+    ]
+  },
+  {
+    "sector": "Others",
+    "stocks": [
+      {
+        "name": "Clean Science",
+        "symbol": "CLEAN",
+        "exchange": "NSE",
+        "purchasePrice": 1600,
+        "qty": 30
+      },
+      {
+        "name": "Deepak Nitrite",
+        "symbol": "DEEPAKNTR",
+        "exchange": "NSE",
+        "purchasePrice": 2200,
+        "qty": 20
+      },
+      {
+        "name": "Fine Organic",
+        "symbol": "FINEORG",
+        "exchange": "NSE",
+        "purchasePrice": 4300,
+        "qty": 15
+      },
+      {
+        "name": "Gravita",
+        "symbol": "GRAVITA",
+        "exchange": "NSE",
+        "purchasePrice": 2000,
+        "qty": 10
+      },
+      {
+        "name": "SBI Life",
+        "symbol": "SBILIFE",
+        "exchange": "NSE",
+        "purchasePrice": 1200,
+        "qty": 40
+      }
+    ]
+  }
+]
